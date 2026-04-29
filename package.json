@@ -1,0 +1,9 @@
+{
+  "name": "@gutu-plugin/membership-access-core",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./framework/builtin-plugins/membership-access-core/src/host-plugin/index.ts"
+  }
+}
